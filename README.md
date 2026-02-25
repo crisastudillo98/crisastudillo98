@@ -1,4 +1,11 @@
-## Hi there 👋
+# Hi, I'm Cristian Camilo 👋
+
+Data Scientist  
+
+I design predictive models and extract insights from data.  
+Focused on regression, time series and applied machine learning.
+
+Always improving models, optimizing systems and learning something new.
 
 <!--
 **crisastudillo98/crisastudillo98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
